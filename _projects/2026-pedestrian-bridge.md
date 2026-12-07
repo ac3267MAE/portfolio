@@ -91,6 +91,19 @@ For reasons why I chose the design choices I did, reference part 6 below!
 
 ## 5) Structural Analysis (Joints, fbds, etc) 
 
+Loads and Reactions
+Load on one truss: 15 kN  + 0.29 kN ( accounting for self weight of 29.6 kg!) = 15.29 kN
+
+<img
+  src="{{ '/assets/images/fbdsandjointanalysis.pdf' | relative_url }}"
+  alt="jointandfbdanalysis"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
+
+Member forces summary:
+
+
+
 
 
 
