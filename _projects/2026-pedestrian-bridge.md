@@ -42,7 +42,13 @@ Basic things I kept in mind during my research: Truss layouts fitting a 12 meter
 
 **Sketches:**
 
-[View my bridge research sketches! (PDF)](../assets/images/bridge-research-sketches.pdf)
+<iframe
+  src="{{ '/assets/images/bridge-research-sketches.pdf' | relative_url }}"
+  width="100%"
+  height="700"
+  style="border: 1px solid #ddd;"
+  title="Preliminary bridge research sketches">
+</iframe>
 
 ## 3.1 Pugh Matrix Decision
 
