@@ -69,9 +69,12 @@ Initial choice: Pratt!
 - the long 3.2 m diagonals are in tension and all compression members are short (2 meters and 2.5 meters)
 
   
+## 4) Goemetry / Dimensioned Drawing
 
 
 
+
+## 5) Structural Analysis (Joints, fbds, etc) 
 
 
 
