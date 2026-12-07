@@ -1,7 +1,13 @@
---
-title: "Ithaca pedestrian truss Bridge"
-description: "Design + optimization of 12 meter long pedestrian bridge
---
+---
+layout: project
+title: "Ithaca Pedestrian Truss Bridge"
+description: "Design and optimization of a 12-meter pedestrian bridge"
+technologies:
+  - Structural Analysis
+featured: true
+image: /assets/images/bridge-research-sketches.png
+imagealt: "Preliminary sketches comparing pedestrian bridge truss configs"
+---
 
 #ac3267
 #December 6th, 2026
