@@ -57,8 +57,11 @@ from the three designs above. At this stage I don't rreally have member sizes,  
 The scores are 1–5 (with 5 being the best!) 
 
 **Pugh Matrix table!**
-
-[View Pugh Matrix Table! (PDF)](../assets/images/pughmatrix.png)
+<img
+  src="{{ '/assets/images/pughmatrix.png' | relative_url }}"
+  alt="Pugh Matrix comparing three proposed pedestrian bridge truss designs"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
 
 Initial choice: Pratt!
 - tension members can be thin since they only need to resist yielding
