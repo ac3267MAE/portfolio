@@ -52,7 +52,7 @@ The scores are 1–5 (with 5 being the best!)
 
 **Pugh Matrix table!**
 
-
+![Pugh Matrix comparing the three proposed truss designs]({{ '/assets/images/pughmatrix.png' | relative_url }})
 
 Initial choice: Pratt!
 - tension members can be thin since they only need to resist yielding
