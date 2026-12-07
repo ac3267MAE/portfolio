@@ -42,7 +42,7 @@ Basic things I kept in mind during my research: Truss layouts fitting a 12 meter
 
 **Sketches:**
 
-[View my preliminary bridge research sketches (PDF)](../assets/images/bridge-research-sketches.pdf)
+[View my bridge research sketches! (PDF)](../assets/images/bridge-research-sketches.pdf)
 
 ## 3.1 Pugh Matrix Decision
 
@@ -52,7 +52,7 @@ The scores are 1–5 (with 5 being the best!)
 
 **Pugh Matrix table!**
 
-![Pugh Matrix comparing the three proposed truss designs]({{ '/assets/images/pughmatrix.png' | relative_url }})
+[View Pugh Matrix Table! (PDF)](../assets/images/pughmatrix.png)
 
 Initial choice: Pratt!
 - tension members can be thin since they only need to resist yielding
