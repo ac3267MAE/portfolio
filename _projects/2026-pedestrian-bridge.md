@@ -50,7 +50,7 @@ Basic things I kept in mind during my research: Truss layouts fitting a 12 meter
   title="Preliminary bridge research sketches">
 />
 
-## 3.1 Pugh Matrix Decision
+## Pugh Matrix Decision
 
 My project team introduced me to a cool way of narrowing down decisions when trying to pick the best design, which is the Pugh Matrix! I made one of my own to try and pick
 from the three designs above. At this stage I don't rreally have member sizes,  any masses or deflections, so I compare the three layouts only on what I can reason about from how the load travels through each one!
@@ -71,7 +71,10 @@ Initial choice: Pratt!
   
 ## 4) Goemetry / Dimensioned Drawing
 
+Drawing of OF ONE SIDE TRUSS (two identical trusses, 2 meters apart)
+All dimensions in meters Members: B = bottom trusses, T = top trusses, V = vertical trusses, D = diagonal trusses
 
+**Sketch**
 
 
 ## 5) Structural Analysis (Joints, fbds, etc) 
