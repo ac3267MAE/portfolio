@@ -102,7 +102,29 @@ Load on one truss: 15 kN  + 0.29 kN ( accounting for self weight of 29.6 kg!) = 
 
 Member forces summary:
 
+<img
+  src="{{ '/assets/images/Memberforcessummary.png' | relative_url }}"
+  alt="Member force summary"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
 
+Bottom trusses in tension (largest at midspan)
+Top trusses in compression
+Diagonals in tension (largest near the supports)
+Verticals in compression (and the center vertical V4 carries zero force)
+
+## 6) Materials and Cross Section analysis/ decisions
+
+Research/ Analysis: 
+
+<img
+  src="{{ '/assets/images/materialsandccrosssection.png' | relative_url }}"
+  alt="Member force summary"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
+
+Both materials sized w/ the same procedure for the uniform load (same tube , min wall 1.5 mm)
+From m comparison, aluminum gives a 2.3x lighter bridge. Steel would be stiffer (less deflection), but deflection is not really governing limit here, so the extra stiffness is sort of wasted.
 
 
 
