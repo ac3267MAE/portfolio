@@ -44,6 +44,24 @@ Basic things I kept in mind during my research: Truss layouts fitting a 12 meter
 
 [View my preliminary bridge research sketches (PDF)](../assets/images/bridge-research-sketches.pdf)
 
+## 3.1 Pugh Matrix Decision
+
+My project team introduced me to a cool way of narrowing down decisions when trying to pick the best design, which is the Pugh Matrix! I made one of my own to try and pick
+from the three designs above. At this stage I don't rreally have member sizes,  any masses or deflections, so I compare the three layouts only on what I can reason about from how the load travels through each one!
+The scores are 1–5 (with 5 being the best!) 
+
+**Pugh Matrix table!**
+
+
+
+Initial choice: Pratt!
+- tension members can be thin since they only need to resist yielding
+- compression members must be thick to resist buckling
+- the long 3.2 m diagonals are in tension and all compression members are short (2 meters and 2.5 meters)
+
+  
+
+
 
 
 
