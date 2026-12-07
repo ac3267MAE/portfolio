@@ -36,7 +36,7 @@ Basic things I kept in mind during my research: Truss layouts fitting a 12 meter
 
 **Sketches:**
 
-[View my researched bridge sketches (PDF)](/assets/images/Sketches%20of%20researched%20bridges%20%20.pdf)
+[View my researched bridge sketches (PDF)]({{ '/assets/images/bridge-research-sketches.pdf' | relative_url }})
 
 
 
