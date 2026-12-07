@@ -126,6 +126,22 @@ Research/ Analysis:
 Both materials sized w/ the same procedure for the uniform load (same tube , min wall 1.5 mm)
 From m comparison, aluminum gives a 2.3x lighter bridge. Steel would be stiffer (less deflection), but deflection is not really governing limit here, so the extra stiffness is sort of wasted.
 
+Member Stress and FOS:
+
+<img
+  src="{{ '/assets/images/MemberstressFOS.png' | relative_url }}"
+  alt="Member stress, FOS"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
+
+Deflection at a joint is = sum of (F x u x L)/(A x E
+WHere: F = member force under the load, u = member force when a 1 kN  load is applied at the joint, L = length, A = area, E = 69 GPa (reiterated in pdf)
+
+<img
+  src="{{ '/assets/images/Deflection.png' | relative_url }}"
+  alt="Deflection"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
 
 
 
