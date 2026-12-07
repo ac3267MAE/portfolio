@@ -59,7 +59,7 @@ The scores are 1–5 (with 5 being the best!)
 **Pugh Matrix table!**
 <img
   src="{{ '/assets/images/pughmatrix.png' | relative_url }}"
-  alt="Pugh Matrix comparing three proposed pedestrian bridge truss designs"
+  alt="Pugh Matrix comparing three bridge truss designs"
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
 
@@ -74,10 +74,24 @@ Initial choice: Pratt!
 Drawing of OF ONE SIDE TRUSS (two identical trusses, 2 meters apart)
 All dimensions in meters Members: B = bottom trusses, T = top trusses, V = vertical trusses, D = diagonal trusses
 
-**Sketch**
+**Drawing**
+<img
+  src="{{ '/assets/images/proposedgeometry.png' | relative_url }}"
+  alt="Drawing for Bridge"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
 
+Panel length 2 meters
+height 2.5  meters
+Diagonals 3.202 meters long (Pythgorrean theorem
+theta = arctan(2.5/2.0) = 51.34 degrees (cos θ = 0.6247, sin θ = 0.7809)
+the truss is symmetric about x = 6 meters
+
+For reasons why I chose the design choices I did, reference part 6 below!
 
 ## 5) Structural Analysis (Joints, fbds, etc) 
+
+
 
 
 
