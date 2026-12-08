@@ -43,12 +43,13 @@ Basic things I kept in mind during my research: Truss layouts fitting a 12 meter
 
 **Sketches:**
 
-<img
+<iframe
   src="{{ '/assets/images/bridge-research-sketches.pdf' | relative_url }}"
-  alt="bridge sketches"
-  style="width: 100%; height: auto; display: block; margin: 20px auto;"
-/>
-
+  width="100%"
+  height="700px"
+  style="border: none;"
+>
+</iframe>
 ## Pugh Matrix Decision
 
 My project team introduced me to a cool way of narrowing down decisions when trying to pick the best design, which is the Pugh Matrix! I made one of my own to try and pick
@@ -104,7 +105,7 @@ Load on one truss: 15 kN  + 0.29 kN ( accounting for self weight of 29.6 kg!) = 
 Member forces summary:
 
 <iframe
-  src="{{ '/assets/images/Memberforcessummary.pdf' | relative_url }}"
+  src="{{ '/assets/images/Memberforcesummary.pdf' | relative_url }}"
   width="100%"
   height="700px"
   style="border: none;"
@@ -121,7 +122,7 @@ Verticals in compression (and the center vertical V4 carries zero force)
 Research/ Analysis: 
 
 <img
-  src="{{ '/assets/images/materialsandcrosssection.png' | relative_url }}"
+  src="{{ '/assets/images/materialandcrosssection.png' | relative_url }}"
   alt="Materials and cross section"
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
