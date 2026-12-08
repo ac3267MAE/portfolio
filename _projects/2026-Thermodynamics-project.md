@@ -1,7 +1,7 @@
 ---
 layout: project
 title: "Automobile A/C, Converting from R134a to R1234yf"
-description: "Thermodynamic comparison of a vapor compression refrigeration cycle using R-134a and R-1234yf"
+description: "Thermodynamics: comparison of vapor compression refrigeration cycle using R134a and R1234yf"
 technologies:
   - Structural Analysis
 featured: true
@@ -15,7 +15,7 @@ imagealt: bagraph find
 **ENGRD 2210 Thermo, FALL 2026**
 
 ## 1)  Summary
-An automobile air conditioning system that uses R-134a is being redesigned to use R-1234yf. 
+An automobile air conditioning system that uses R134a is being redesigned to use R1234yf. 
 The cooling stays the same, so we are tring to figure out what changes inside the system when only the refrigerant changes.
 Basic/ summary of findings: the same cooling takes 33.6% more refrigerant mass flow, 14.6% more compressor inlet volume flow, and about 10.5% more compressor power, and the cooling COP drops from 3.63 to 3.29. 
 The pressures barely change.
@@ -49,8 +49,7 @@ Diving into this system, I know I have to keep these requirements in mind (gener
 
 Assumptions to make: this is steady state and no pressure is lost in the heat exchangers, and we neglect changes in kinetic and potential energy.
 
-I used the supplied R-1234yf saturation table (T table) for states 1, 3, 4 and 2s, and the supplied superheated vapor tables (13 bar block on page 29, 14 bar block on page 31) 
-for the actual discharge temperature. The R134a numbers in the comparison come from the supplied baseline!
+I used the supplied R1234yf saturation table for states 1, 3, 4 and 2s, and the supplied superheated vapor tables  for the actual discharge temperature. The R134a numbers in the comparison come from the supplied baseline!
 
 
 ## 3) PT A) Operating Pressures
