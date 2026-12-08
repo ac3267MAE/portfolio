@@ -5,8 +5,8 @@ description: "Thermodynamic comparison of a vapor compression refrigeration cycl
 technologies:
   - Structural Analysis
 featured: true
-image: 
-imagealt: 
+image: /assets/images/bargraphfindings.png
+imagealt: bagraph find
 ---
 
 #ac3267
@@ -96,6 +96,14 @@ R1234yf State table:
 
 <img
   src="{{ '/assets/images/R1234yf state table.png' | relative_url }}"
+  alt="state table"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
+
+R1234yf cycle on Ph:
+
+<img
+  src="{{ '/assets/images/r1234yfcycle.png' | relative_url }}"
   alt="state table"
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
