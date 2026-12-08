@@ -80,8 +80,11 @@ The extra energy from compressor inefficiency pushes it across the vapor line!
 
 Then, i did interlopation for the discharge temperature T2, where I find T where h = 395.94 kJ/kg in the superheated tables, at 13 bar and 14 bar, then interpolate in pressure!
 
-
-
+<img
+  src="{{ '/assets/images/interloping.png' | relative_url }}"
+  alt="INterloping"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
 
 
 
