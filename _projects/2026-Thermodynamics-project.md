@@ -60,11 +60,28 @@ For the isentropic compressor outlet, i first have to check which region the sta
 It is also inside the saturation dome, which i can confirm w/ the superheated table, as in the p = 13 bar block, T = 50 C, has s = 1.6090, which is above 1.5987, so there is no superheated state with s = 1.5987. 
 That is why i used theq auality method:
 
+
+<img
+  src="{{ '/assets/images/qualitymethod.png' | relative_url }}"
+  alt="quality method"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
+
+State 2: actual compressor outlet 
+
 <img
   src="{{ '/assets/images/State2calc.png' | relative_url }}"
   alt="State 2 calculation"
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
+
+Compared with hg at 13.023 bar, which gives us = 391.98 kJ/kg, we see h2 is larger, so the actual discharge state is a little bit superheated vapor, even though the isentropic one was wet.
+The extra energy from compressor inefficiency pushes it across the vapor line!
+
+Then, i did interlopation for the discharge temperature T2, where I find T where h = 395.94 kJ/kg in the superheated tables, at 13 bar and 14 bar, then interpolate in pressure!
+
+
+
 
 
 
