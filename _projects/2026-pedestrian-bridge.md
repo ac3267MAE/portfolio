@@ -119,8 +119,8 @@ Verticals in compression (and the center vertical V4 carries zero force)
 Research/ Analysis: 
 
 <img
-  src="{{ '/assets/images/materialsandccrosssection.png' | relative_url }}"
-  alt="Member force summary"
+  src="{{ '/assets/images/materialandcrosssection.png' | relative_url }}"
+  alt="MAterial and cross section"
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
 
