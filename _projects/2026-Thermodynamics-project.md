@@ -14,7 +14,7 @@ imagealt:
 
 **ENGRD 2210 Thermo, FALL 2026**
 
-## 1.  Summary
+## 1)  Summary
 An automobile air conditioning system that uses R-134a is being redesigned to use R-1234yf. 
 The cooling stays the same, so we are tring to figure out what changes inside the system when only the refrigerant changes.
 Basic/ summary of findings: the same cooling takes 33.6% more refrigerant mass flow, 14.6% more compressor inlet volume flow, and about 10.5% more compressor power, and the cooling COP drops from 3.63 to 3.29. 
@@ -23,7 +23,7 @@ The pressures barely change.
 Here is a visual summary of all findings!
 
 
-## 2. System + assumptions
+## 2) System + assumptions
 
 The system is a vapor compression cycle, where it goes from compressor to condenser to expansion valve to evaporator.
 Diving into this system, I know I have to keep these requirements in mind (general summary)
@@ -40,9 +40,19 @@ I used the supplied R-1234yf saturation table (T table) for states 1, 3, 4 and 2
 for the actual discharge temperature. The R134a numbers in the comparison come from the supplied baseline!
 
 
-## 3.)
-
+## 3) PT A) Operating Pressures
 Using Sat tabes:
+
+<img
+  src="{{ '/assets/images/Operatingpressures(A).png' | relative_url }}"
+  alt="Operating Pressures calc"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
+
+## 4) PT B) The 4 states
+
+
+
 
 
 
