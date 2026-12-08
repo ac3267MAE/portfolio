@@ -51,6 +51,14 @@ Using Sat tabes:
 
 ## 4) PT B) The 4 states
 
+<img
+  src="{{ '/assets/images/4states.png' | relative_url }}"
+  alt="Operating Pressures calc"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
+
+And since s2s is less than sg at the condenser pressure, the state is a two phase mixture!
+It is also inside the saturation dome, which i can confirm w/ the superheated table, as in the p = 13 bar block, T = 50 C, has s = 1.6090, which is above 1.5987, so there is no superheated state with s = 1.5987. That is why i used theq auality method.
 
 
 
