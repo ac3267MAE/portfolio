@@ -29,12 +29,10 @@ Here is a visual summary of all findings!
 />
 
 <img
-  src="{{ '/assets/images/R1234yf state table.png' | relative_url }}"
+  src="{{ '/assets/images/r1234yfcycle.png' | relative_url }}"
   alt="state table"
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
-
-
 
 ## 2) System + assumptions
 
