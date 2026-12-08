@@ -104,13 +104,11 @@ Load on one truss: 15 kN  + 0.29 kN ( accounting for self weight of 29.6 kg!) = 
 
 Member forces summary:
 
-<iframe
-  src="{{ '/assets/images/Memberforcesummary.pdf' | relative_url }}"
-  width="100%"
-  height="700px"
-  style="border: none;"
->
-</iframe>
+<img
+  src="{{ '/assets/images/Memberforcesummary.png' | relative_url }}"
+  alt="Member forces summary"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
 
 Bottom trusses in tension (largest at midspan)
 Top trusses in compression
