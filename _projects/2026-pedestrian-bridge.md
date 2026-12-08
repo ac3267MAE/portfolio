@@ -159,8 +159,23 @@ The structural mass of 59.3 kg is only about 1.9% of the 30 kN load it is carryi
 
 ## 9) Comparisons with other thingies
 
+Iteration 1 was me trying to guess... 35 mm tubes in the Warren design buckles
+Iteration 2 is safe, but heavy, so I tried to optimize it in later designs. 
+Iterations 3 and 4 compared layouts at equal sizing effort! Howe 58.7 kg, Warren 58.7 kg, Pratt 56.0 kg, and Pratt is best (all compared for specified uniform load).
+Iteration 6 is the best!!!!!
 
+<img
+  src="{{ '/assets/images/Comparisons.png' | relative_url }}"
+  alt="Comparisons"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
 
+## 10) FINAL DESIGN: 
 
+<img
+  src="{{ '/assets/images/proposedgeometry.png' | relative_url }}"
+  alt="Drawing for Bridge"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
 
 
