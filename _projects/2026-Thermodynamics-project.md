@@ -86,6 +86,9 @@ Then, i did interlopation for the discharge temperature T2, where I find T where
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
 
+R1234yf State table:
+
+
 
 
 
