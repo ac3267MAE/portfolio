@@ -44,11 +44,9 @@ Basic things I kept in mind during my research: Truss layouts fitting a 12 meter
 **Sketches:**
 
 <img
-  src="{{ '/assets/images/bridge-research-sketches.pdf' | relative_url }}"
-  width="100%"
-  height="700"
-  style="border: 1px solid #ddd;"
-  title="Preliminary bridge research sketches">
+  src="{{ '/assets/images/bridge-research-sketches.png' | relative_url }}"
+  alt="Pugh Matrix comparing three bridge truss designs"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
 
 ## Pugh Matrix Decision
