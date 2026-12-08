@@ -138,7 +138,7 @@ Tthe absolute enthalpy values cannot be compared directly because each table set
 />
 
 Frist, mass flow rate increases 33.6%. The refrigerating effect/kg falls by 25.2%, and mass flow is the cooling capacity divided by that number, Basically in order to carry the same 6.5 kW, about a third more refrigerant has to circulate. 
-- Compressor inlet volume flow increases 14.6%. Mass flow is up by 33.6%, but R1234yf vapor at the inlet is denser. Multiplying the two effects 1.336 x 0.858 gives us 1.146.
+- Compressor inlet volume flow increases 14.6%, and mass flow is up by 33.6%, but R1234yf vapor at the inlet is denser. Multiplying the two effects 1.336 x 0.858 gives us 1.146.
 - Compressor power increases about 10.5%. The work per kilogram actually drops, but 33.6% more kilograms are being compressed every second!
 - Pressures: The evaporator pressure rises by 0.105 bar (which is increase by 2.9%), from 3.626 to 3.731 bar. The condenser pressure falls by 0.166 bar (which decrease 1.3%), from 13.189 to 13.023 bar. The pressure ratio drops from 3.64 to 3.49 (which is decrease 4.1%)
 - The condenser heat rejection increases by 2.3% (8.29 to 8.48 kW). Since Qe is fixed, and Wc increased, the condenser must reject slightly more heat.
