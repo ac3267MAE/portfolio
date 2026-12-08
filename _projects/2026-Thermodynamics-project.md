@@ -40,9 +40,10 @@ I used the supplied R-1234yf saturation table (T table) for states 1, 3, 4 and 2
 for the actual discharge temperature. The R134a numbers in the comparison come from the supplied baseline!
 
 
-## 3. A) Operating Pressures
+## 3.)
 
 Using Sat tabes:
+
 
 
 
