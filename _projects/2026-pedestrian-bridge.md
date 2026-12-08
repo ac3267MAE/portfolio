@@ -44,8 +44,8 @@ Basic things I kept in mind during my research: Truss layouts fitting a 12 meter
 **Sketches:**
 
 <img
-  src="{{ '/assets/images/bridge-research-sketches.png' | relative_url }}"
-  alt="Pugh Matrix comparing three bridge truss designs"
+  src="{{ '/assets/images/bridge-research-sketches.pdf' | relative_url }}"
+  alt="bridge sketches"
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
 
@@ -93,19 +93,23 @@ For reasons why I chose the design choices I did, reference part 6 below!
 Loads and Reactions
 Load on one truss: 15 kN  + 0.29 kN ( accounting for self weight of 29.6 kg!) = 15.29 kN
 
-<img
+<iframe
   src="{{ '/assets/images/fbdsandjointanalysis.pdf' | relative_url }}"
-  alt="jointandfbdanalysis"
-  style="width: 100%; height: auto; display: block; margin: 20px auto;"
-/>
+  width="100%"
+  height="700px"
+  style="border: none;"
+>
+</iframe>
 
 Member forces summary:
 
-<img
-  src="{{ '/assets/images/Memberforcessummary.png' | relative_url }}"
-  alt="Member force summary"
-  style="width: 100%; height: auto; display: block; margin: 20px auto;"
-/>
+<iframe
+  src="{{ '/assets/images/Memberforcessummary.pdf' | relative_url }}"
+  width="100%"
+  height="700px"
+  style="border: none;"
+>
+</iframe>
 
 Bottom trusses in tension (largest at midspan)
 Top trusses in compression
@@ -117,8 +121,8 @@ Verticals in compression (and the center vertical V4 carries zero force)
 Research/ Analysis: 
 
 <img
-  src="{{ '/assets/images/materialandcrosssection.png' | relative_url }}"
-  alt="MAterial and cross section"
+  src="{{ '/assets/images/materialsandcrosssection.png' | relative_url }}"
+  alt="Materials and cross section"
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
 
