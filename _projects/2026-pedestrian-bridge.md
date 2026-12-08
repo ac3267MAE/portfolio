@@ -16,12 +16,13 @@ imagealt: "Preliminary sketches comparing pedestrian bridge truss configs"
 
 ## 1. Executive Summary
 
-This project documents my design of a 12 meter long, 2 meter wide pedestrian bridge. After doing research and 
-comparing Pratt, Howe, and Warren bridge configurations and testing some design iterations, I selected a Pratt truss, 6 panels x 2.0 meters, 2.5 meters tall, built with
-6061 aluminum round tubes! I also chose tube sizes for each member so every member just meets the required factor of safety.
+Here is my document of my design of a 12 meter long, 2 meter wide bridge! After doing research and 
+comparing Pratt, Howe, and Warren bridge configs and testing some design iterations, I selected a Pratt truss!
+6 panels x 2.0 meters, 2.5 meters tall, built with 6061 aluminum round tubes
+I also chose tube sizes for each member so every member just meets the required factor of safety, which led me to:
 
 Final Results: 
-mass: 59.3 kg, Max midspan deflection: 20.9 mm, Min factor of safety: 2.02, Distinct tube sizes: 5
+mass: 59.3 kg, max midspan deflection: 20.9 mm, Min factor of safety: 2.02, Distinct tube sizes: 5
 
 ## 2. Design Objectives, Given restraints/assumptions to consider:
 
@@ -32,8 +33,8 @@ Span = 12 meters and height 2-3 meters, Width 2 meters
 Planar + pin jointed, symmetric, rigid
 
 Assumptions:
-All joints = frictionless pins, (members carry only axial force, all loads act at joints)
-Self weight of truss members is included and lumped on the bottom joints (simple)
+All joints = frictionless pins, (members carry only axial F, all loads at joints)
+Self weight of truss members is included and acting on the bottom joints so it is simple
 
 ## 3. Concept Research/ Initial Sketches!
 
@@ -134,6 +135,8 @@ Member Stress and FOS:
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
 
+## 7) Deflection
+
 Deflection at a joint is = sum of (F x u x L)/(A x E
 WHere: F = member force under the load, u = member force when a 1 kN  load is applied at the joint, L = length, A = area, E = 69 GPa (reiterated in pdf)
 
@@ -143,7 +146,17 @@ WHere: F = member force under the load, u = member force when a 1 kN  load is ap
   style="width: 100%; height: auto; display: block; margin: 20px auto;"
 />
 
+## 8) TOtal mass
 
+The structural mass of 59.3 kg is only about 1.9% of the 30 kN load it is carrying! epic!
+
+<img
+  src="{{ '/assets/images/totalmass.png' | relative_url }}"
+  alt="totalmass"
+  style="width: 100%; height: auto; display: block; margin: 20px auto;"
+/>
+
+## 9) Comparisons with other thingies
 
 
 
