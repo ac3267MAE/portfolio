@@ -5,12 +5,12 @@ description: "Design and optimization of a 12-meter pedestrian bridge"
 technologies:
   - Structural Analysis
 featured: true
-image: /assets/images/bridge-research-sketches.png
-imagealt: "Preliminary sketches comparing pedestrian bridge truss configs"
+image: /assets/images/proposedgeometry.png
+imagealt: "proposed geometry"
 ---
 
-#ac3267
-#December 6th, 2026
+ac3267
+December 6th, 2026
 
 **ENGRD 2020 STATICS, FALL 2026**
 
